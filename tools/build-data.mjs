@@ -26,7 +26,7 @@ function parseArticles() {
   const out = new Map();
   for (const file of readdirSync(new URL("../data/articles/", import.meta.url))) {
     const prefix = file.replace(".txt", "");
-    const text = readFileSync(new URL(`../data/articles/${file}`, import.meta.url), "utf8");
+    const text = readFileSync(new URL(`../data/articles/${file}`, import.meta.url), "utf8").replaceAll("\r\n", "\n");
     for (const block of text.split(/^@/m).slice(1)) {
       const [head, ...rest] = block.split("\n");
       const [key, tagText, star] = head.split("|").map((s) => s.trim());

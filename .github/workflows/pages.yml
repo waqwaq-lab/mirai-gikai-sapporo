@@ -22,7 +22,14 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
-      - run: pnpm build
+      # 文字の形(Google Fonts)の取り込みが、ときどき失敗するので、3回まで試す
+      - run: |
+          for i in 1 2 3; do
+            pnpm build > build.log 2>&1 && exit 0
+            grep -v '^ *at ' build.log | tail -40
+            echo "失敗($i回目)"; sleep 20
+          done
+          exit 1
       - run: node tools/check-site.mjs
       - uses: actions/upload-pages-artifact@v5
         with:
