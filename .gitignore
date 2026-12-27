@@ -1,0 +1,9 @@
+node_modules
+.next
+web/out
+web/next-env.d.ts
+*.tsbuildinfo
+.env*
+.DS_Store
+# 氏名を含むので公開しない
+tools/private-names.json

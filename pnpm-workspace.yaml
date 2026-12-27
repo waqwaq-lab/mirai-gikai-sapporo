@@ -1,0 +1,12 @@
+packages:
+  - "web"
+
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - next@15.5.29
+  - "@next/*"
+
+overrides:
+  # 本家の設定を引き継ぐ(next と typography が古い版を固定しているため)
+  postcss@<8.5.18: 8.5.34
+  postcss-selector-parser@<6.1.5: 6.1.6

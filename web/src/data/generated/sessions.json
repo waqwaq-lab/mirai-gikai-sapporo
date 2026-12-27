@@ -1,0 +1,146 @@
+[
+ {
+  "slug": "r9-1t",
+  "name": "令和9年第1回定例会",
+  "start": "2027-02-10",
+  "end": "2027-03-09",
+  "resultPdf": null,
+  "expected": null,
+  "year": "令和8年度"
+ },
+ {
+  "slug": "r8-4t",
+  "name": "令和8年第4回定例会",
+  "start": "2026-11-27",
+  "end": "2026-12-09",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/08_kekka4t.pdf",
+  "expected": {
+   "議案": 46,
+   "諮問": 1,
+   "意見書案": 7,
+   "決議案": 0,
+   "報告": 5
+  },
+  "year": "令和8年度"
+ },
+ {
+  "slug": "r8-3t",
+  "name": "令和8年第3回定例会",
+  "start": "2026-09-24",
+  "end": "2026-10-30",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/08_kekka3t.pdf",
+  "expected": {
+   "議案": 41,
+   "諮問": 0,
+   "意見書案": 6,
+   "決議案": 0,
+   "報告": 6
+  },
+  "year": "令和8年度"
+ },
+ {
+  "slug": "r8-2t",
+  "name": "令和8年第2回定例会",
+  "start": "2026-05-21",
+  "end": "2026-06-05",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/08_kekka2t.pdf",
+  "expected": {
+   "議案": 22,
+   "諮問": 2,
+   "意見書案": 4,
+   "決議案": 1,
+   "報告": 11
+  },
+  "year": "令和8年度"
+ },
+ {
+  "slug": "r8-1r",
+  "name": "令和8年第1回臨時会",
+  "start": "2026-04-02",
+  "end": "2026-04-03",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/08_kekka1r.pdf",
+  "expected": {
+   "議案": 1,
+   "諮問": 0,
+   "意見書案": 0,
+   "決議案": 0,
+   "報告": 0
+  },
+  "year": "令和8年度"
+ },
+ {
+  "slug": "r8-1t",
+  "name": "令和8年第1回定例会",
+  "start": "2026-02-12",
+  "end": "2026-03-26",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/08_kekka1t.pdf",
+  "expected": {
+   "議案": 48,
+   "諮問": 1,
+   "意見書案": 2,
+   "決議案": 0,
+   "報告": 4
+  },
+  "year": "令和7年度"
+ },
+ {
+  "slug": "r7-4t",
+  "name": "令和7年第4回定例会",
+  "start": "2025-11-26",
+  "end": "2025-12-10",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/07_kekka4t.pdf",
+  "expected": {
+   "議案": 35,
+   "諮問": 1,
+   "意見書案": 3,
+   "決議案": 0,
+   "報告": 3
+  },
+  "year": "令和7年度"
+ },
+ {
+  "slug": "r7-3t",
+  "name": "令和7年第3回定例会",
+  "start": "2025-09-24",
+  "end": "2025-10-31",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/07_kekka3t.pdf",
+  "expected": {
+   "議案": 25,
+   "諮問": 0,
+   "意見書案": 4,
+   "決議案": 0,
+   "報告": 6
+  },
+  "year": "令和7年度"
+ },
+ {
+  "slug": "r7-2t",
+  "name": "令和7年第2回定例会",
+  "start": "2025-05-21",
+  "end": "2025-06-10",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/07_kekka2t_1.pdf",
+  "expected": {
+   "議案": 34,
+   "諮問": 1,
+   "意見書案": 8,
+   "決議案": 0,
+   "報告": 12
+  },
+  "year": "令和7年度"
+ },
+ {
+  "slug": "r7-1r",
+  "name": "令和7年第1回臨時会",
+  "start": "2025-04-02",
+  "end": "2025-04-03",
+  "resultPdf": "https://www.city.sapporo.jp/documents/5907/07_kekka1r.pdf",
+  "expected": {
+   "議案": 1,
+   "諮問": 0,
+   "意見書案": 0,
+   "決議案": 0,
+   "報告": 0
+  },
+  "year": "令和7年度"
+ }
+]
