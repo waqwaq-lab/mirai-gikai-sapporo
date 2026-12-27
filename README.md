@@ -41,6 +41,8 @@ node tools/check-site.mjs         # 内部リンクの点検
 | 意見募集の締め切り | `web/src/features/issues/issues.ts` の `comments`(過ぎると画面から自動で消える。募集の一覧は https://www.city.sapporo.jp/somu/pub-comment/index.html ) |
 | 市民意識調査の順位と割合 | `web/src/features/issues/survey.ts` |
 | 検索での言いかえ(「ゴミ」と「ごみ」など) | `web/src/features/bills/shared/utils/search-bills.ts` の `SAME_WORDS` |
+| 更新の記録(`/updates/`。いちばん上がトップにも出る) | `web/src/config/updates.ts` |
+| 前回から変わった公式ページを調べる | build のあとに `node tools/check-updates.mjs`。直し終えたら `--save` で `data/watch.json` に記録 |
 | 確認日、リンク、ソースコードの公開先 | `web/src/config/site.ts` |
 | 公式資料から取り出したもの | `data/source/`(議案一覧、会派の賛否、提案理由) |
 

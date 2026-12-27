@@ -7,6 +7,7 @@ const LINKS = [
   { label: "暮らしの24の課題", href: routes.issueList() },
   { label: "アンケート結果", href: routes.issues() },
   { label: "このサイトについて", href: routes.about() },
+  { label: "更新の記録", href: routes.updates() },
 ];
 const EXTERNAL = [
   { label: "札幌市議会(公式)", href: OFFICIAL.billList },

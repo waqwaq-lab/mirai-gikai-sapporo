@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { Container } from "@/components/layouts/container";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { OFFICIAL, SITE } from "@/config/site";
-import { bills } from "@/data";
+import { bills, sessionsWithBills } from "@/data";
 import { SURVEY } from "@/features/issues/issues";
 import { routes } from "@/lib/routes";
-import { formatDate } from "@/lib/utils/date";
+import { formatDate, formatYearMonth } from "@/lib/utils/date";
 
 export const metadata: Metadata = { title: "このサイトについて" };
 
@@ -43,7 +44,9 @@ export default function AboutPage() {
       </Section>
       <Section title="載せているもの">
         <p>
-          2025年度と2026年度(2025年4月から2026年12月まで)の議案・諮問・意見書案・決議案・報告の
+          2025年度と2026年度(2025年4月から
+          {formatYearMonth(sessionsWithBills[0].end)}
+          まで)の議案・諮問・意見書案・決議案・報告の
           {bills.length}件です。
           {explained === bills.length
             ? "すべてに、わかりやすい題名と説明を付けました。"
@@ -66,7 +69,19 @@ export default function AboutPage() {
         </p>
         <p>
           資料は{formatDate(SITE.checkedOn)}
-          に確かめました。その後の訂正や更新は反映されていません。正確な内容は公式資料をご確認ください。
+          に確かめました。その後の訂正や更新は、次の確認まで反映されません。正確な内容は公式資料をご確認ください。
+        </p>
+      </Section>
+      <Section title="更新">
+        <p>
+          月に1回をめどに公式資料を確かめ、変わったところを直します。直した内容は
+          <Link
+            href={routes.updates()}
+            className="text-primary-accent underline"
+          >
+            更新の記録
+          </Link>
+          に載せます。
         </p>
       </Section>
       <Section title="もとにした公式資料">

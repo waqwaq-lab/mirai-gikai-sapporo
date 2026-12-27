@@ -13,6 +13,8 @@ export const routes = {
   issues: () => "/issues/",
   issue: (id: string) => `/issues/${id}/`,
   about: () => "/about/",
+  /** いつ何を直したかの記録 */
+  updates: () => "/updates/",
 } as const;
 
 /** next/image を通さない画像などに、置き場所のフォルダ名を付ける */

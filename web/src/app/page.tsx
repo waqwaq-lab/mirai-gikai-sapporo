@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { Container } from "@/components/layouts/container";
 import { OFFICIAL, SITE } from "@/config/site";
+import { UPDATES } from "@/config/updates";
 import {
   bills,
   billsInSession,
@@ -18,7 +19,11 @@ import { BillDisclaimer } from "@/features/bills/server/components/bill-disclaim
 import { issues, toIssueSearchItem } from "@/features/issues/issues";
 import { CurrentSession } from "@/features/sessions/client/components/current-session";
 import { routes } from "@/lib/routes";
-import { formatDateWithDots } from "@/lib/utils/date";
+import {
+  formatDate,
+  formatDateWithDots,
+  formatYearMonth,
+} from "@/lib/utils/date";
 
 export const metadata: Metadata = {
   title: {
@@ -52,6 +57,14 @@ export default function Home() {
               </Link>
             </p>
           </div>
+          <p className="mb-4 text-center text-sm leading-relaxed">
+            <Link href={routes.updates()} className="inline-block py-1.5">
+              更新：{formatDate(UPDATES[0].on)}{" "}
+              <span className="inline-block text-primary-accent underline">
+                {UPDATES[0].title}
+              </span>
+            </Link>
+          </p>
           <CurrentSession sessions={sessions} initialToday={SITE.checkedOn} />
         </div>
 
@@ -62,7 +75,8 @@ export default function Home() {
           </h2>
         </div>
         <p className="mb-5 text-sm leading-relaxed text-mirai-text-secondary">
-          2025年4月から2026年12月までに出された議案・意見書案・報告など
+          2025年4月から{formatYearMonth(sessionsWithBills[0].end)}
+          までに出された議案・意見書案・報告など
           {bills.length}件です。はじめは今年度(2026年4月から)の分を表示します。
           <a
             href={OFFICIAL.petitions}

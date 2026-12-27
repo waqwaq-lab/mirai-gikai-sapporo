@@ -25,6 +25,12 @@ export function formatDateWithDots(dateString: string): string {
   return jstNumericDateFormat.format(date).replaceAll("/", ".");
 }
 
+/** 「2026年12月」の形 */
+export function formatYearMonth(dateString: string): string {
+  const [year, month] = dateString.split("-").map(Number);
+  return `${year}年${month}月`;
+}
+
 /** 「1月18日」の形 */
 export function formatMonthDay(dateString: string): string {
   const [, month, day] = dateString.split("-").map(Number);
