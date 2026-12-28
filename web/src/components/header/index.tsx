@@ -5,12 +5,12 @@ import { SITE } from "@/config/site";
 import { asset, routes } from "@/lib/routes";
 
 const NAV = [
-  { label: "暮らしの24の課題", href: routes.issueList() },
   { label: "アンケート結果", href: routes.issues() },
+  { label: "議案", href: routes.billsList() },
 ];
 
 const ITEM_CLASS =
-  "flex h-10 items-center rounded-full px-2 text-sm font-bold whitespace-nowrap hover:bg-muted max-[395px]:px-1 max-[395px]:text-[13px] max-[360px]:text-[12px] md:h-11 md:px-4";
+  "flex h-10 items-center rounded-full px-2 text-sm font-bold whitespace-nowrap hover:bg-muted md:h-11 md:px-4";
 
 /** スマホの幅では、サイト名とメニューを2段に分ける */
 export function Header() {

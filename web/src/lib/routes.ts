@@ -1,14 +1,14 @@
 export const routes = {
   home: () => "/",
-  /** 議案の一覧と検索は、トップにある */
-  billsList: () => "/",
+  /** 議案の一覧と検索 */
+  billsList: () => "/bills/",
   /** 絞り込んだ議案の一覧。結果のところまで進む */
-  billsWithTag: (tagId: string) => `/?year=all&tag=${tagId}#results`,
+  billsWithTag: (tagId: string) => `/bills/?year=all&tag=${tagId}#results`,
   billDetail: (id: string) => `/bills/${id}/`,
   billDetailHard: (id: string) => `/bills/${id}/detailed/`,
   session: (slug: string) => `/sessions/${slug}/`,
-  /** 24の課題の一覧 */
-  issueList: () => "/kadai/",
+  /** 24の課題の一覧。トップの中にある */
+  issueList: () => "/#kadai",
   /** 調査の順位表と、課題の説明 */
   issues: () => "/issues/",
   issue: (id: string) => `/issues/${id}/`,

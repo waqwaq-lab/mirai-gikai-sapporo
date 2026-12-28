@@ -4,8 +4,8 @@ import { routes } from "@/lib/routes";
 
 const LINKS = [
   { label: "トップ", href: routes.home() },
-  { label: "暮らしの24の課題", href: routes.issueList() },
   { label: "アンケート結果", href: routes.issues() },
+  { label: "議案", href: routes.billsList() },
   { label: "このサイトについて", href: routes.about() },
   { label: "更新の記録", href: routes.updates() },
 ];

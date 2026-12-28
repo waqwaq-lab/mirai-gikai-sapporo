@@ -34,8 +34,8 @@ node tools/check-site.mjs         # 内部リンクの点検
 | テーマ(調査の22項目+4つ) | `data/tags.json`(`rank` は調査の順位) |
 | 同じ事業の議案のつながり | `data/related.json` |
 | 暮らしの課題 | `web/src/features/issues/issues.ts` |
-| トップ(議案の検索と一覧、これまでの会期) | `web/src/app/page.tsx` |
-| 24の課題の一覧(`/kadai/`) | `web/src/app/kadai/page.tsx` |
+| トップ(帯、更新の表示、本日の市議会、24の課題の一覧) | `web/src/app/page.tsx` |
+| 議案(`/bills/`。検索と一覧、これまでの会期) | `web/src/app/bills/page.tsx` |
 | 調査の順位表と課題の説明(`/issues/`) | `web/src/app/issues/page.tsx`、`web/src/features/issues/survey-ranking.tsx` |
 | 課題ごとのページ(`/issues/課題のid/`) | `web/src/app/issues/[id]/page.tsx` |
 | 意見募集の締め切り | `web/src/features/issues/issues.ts` の `comments`(過ぎると画面から自動で消える。募集の一覧は https://www.city.sapporo.jp/somu/pub-comment/index.html ) |

@@ -51,6 +51,7 @@ export async function BillDetailPage({
           <Breadcrumb
             items={[
               { label: "トップ", href: routes.home() },
+              { label: "議案", href: routes.billsList() },
               { label: session.name, href: routes.session(session.slug) },
               { label: bill.no },
             ]}

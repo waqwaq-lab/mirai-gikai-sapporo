@@ -10,7 +10,7 @@ const store = new URL("../data/watch.json", import.meta.url);
 const SKIP = /github\.(com|io)|gikai\.team-mir\.ai|stream\.jfit|siteitosi\.jp|education\.dotsu\.co\.jp/; // 最後のものは、開くたびに中身が変わる報道のページ
 const urls = new Set(["https://www.city.sapporo.jp/somu/pub-comment/index.html"]);
 for (const f of readdirSync(out, { recursive: true }).map((x) => String(x).replaceAll("\\", "/"))) {
-  if (!/^(index\.html|(issues|about|kadai)\/.*\.html)$/.test(f)) continue;
+  if (!/^((bills\/)?index\.html|(issues|about)\/.*\.html)$/.test(f)) continue;
   for (const [, u] of readFileSync(new URL(f, out), "utf8").matchAll(/href="(https?:\/\/[^"#]+)/g)) {
     if (!SKIP.test(u)) urls.add(u.replaceAll("&amp;", "&"));
   }

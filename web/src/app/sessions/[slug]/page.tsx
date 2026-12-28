@@ -43,6 +43,7 @@ export default async function SessionPage({ params }: Props) {
       <Breadcrumb
         items={[
           { label: "トップ", href: routes.home() },
+          { label: "議案", href: routes.billsList() },
           { label: session.name },
         ]}
       />
